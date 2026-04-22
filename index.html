@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Scroll of Elements — Which Bender Are You?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="starfield"></div>
+
+<div class="scroll-container" id="main-scroll" data-theme="default">
+
+    <header class="scroll-header">
+        <div class="element-row">
+            <span class="mini-element" title="Air">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><path d="M25 40 Q 50 25, 75 40 Q 50 55, 25 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M25 55 Q 50 40, 75 55 Q 50 70, 25 55" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M30 70 Q 50 60, 70 70" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+            </span>
+            <span class="mini-element" title="Water">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><path d="M50 20 Q 30 45, 30 62 Q 30 80, 50 80 Q 70 80, 70 62 Q 70 45, 50 20 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="mini-element" title="Earth">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><rect x="30" y="30" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="50" cy="50" r="5" fill="currentColor"/></svg>
+            </span>
+            <span class="mini-element" title="Fire">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/><path d="M50 18 Q 30 40, 35 60 Q 40 80, 50 82 Q 60 80, 65 60 Q 70 40, 50 18 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>
+            </span>
+        </div>
+        <h1>The Scroll of Elements</h1>
+        <p class="subtitle">"Water. Earth. Fire. Air."</p>
+    </header>
+
+    <section id="intro" class="panel active">
+        <p class="intro-lead">
+            Long ago, the four nations lived together in harmony. Each element speaks to a different spirit — a different way of moving through the world.
+        </p>
+        <p class="intro-text">
+            Answer eight simple questions and discover which path is yours. Will you flow like water? Stand firm like earth? Burn bright like fire? Soar like air? Or prove that greatness needs no bending at all?
+        </p>
+        <div class="center-btn">
+            <button class="option-btn start-btn" onclick="startQuiz()">
+                <span class="option-text">Unroll the Scroll</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="quiz-container" class="panel">
+        <div class="progress-wrap">
+            <div id="progress-text">Question 1 of 8</div>
+            <div id="progress-bar-container">
+                <div id="progress-bar-fill"></div>
+            </div>
+        </div>
+        <div id="question-area"></div>
+    </section>
+
+    <section id="result-box" class="panel">
+        <div class="result-header">
+            <div id="res-icon" class="result-icon"></div>
+            <div class="result-heading">
+                <span class="result-label">Your path is</span>
+                <h2 class="result-title" id="res-title"></h2>
+                <p class="result-tagline" id="res-tagline"></p>
+            </div>
+        </div>
+
+        <blockquote class="result-quote" id="res-quote"></blockquote>
+
+        <div class="analysis-section">
+            <span class="analysis-label">Your Way</span>
+            <p id="res-desc"></p>
+        </div>
+
+        <div class="analysis-section">
+            <span class="analysis-label">Your Strengths</span>
+            <p id="res-strengths"></p>
+        </div>
+
+        <div class="analysis-section">
+            <span class="analysis-label">Kindred Spirits</span>
+            <p id="res-benders"></p>
+        </div>
+
+        <div class="center-btn">
+            <button class="option-btn" onclick="resetQuiz()">
+                <span class="option-text">Take the Quiz Again</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="scroll-footer">
+        <p>"It is important to draw wisdom from many different places."</p>
+        <p class="cite">— Uncle Iroh</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
